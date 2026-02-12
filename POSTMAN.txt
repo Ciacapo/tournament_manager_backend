@@ -1,0 +1,806 @@
+POST TEAMS:
+
+{
+    "success": true,
+    "data": {
+        "team_name": "Inter",
+        "deleted_at": null,
+        "id": 11,
+        "created_at": "2026-02-07 10:39:59",
+        "updated_at": "2026-02-07 10:39:59"
+    },
+    "timestamp": "2026-02-07 10:39:59",
+    "message": "Squadra creata con successo"
+}
+
+{
+    "success": true,
+    "data": {
+        "team_name": "Juventus",
+        "deleted_at": null,
+        "id": 12,
+        "created_at": "2026-02-07 10:41:48",
+        "updated_at": "2026-02-07 10:41:48"
+    },
+    "timestamp": "2026-02-07 10:41:48",
+    "message": "Squadra creata con successo"
+}
+
+{
+    "success": true,
+    "data": {
+        "team_name": "Milan",
+        "deleted_at": null,
+        "id": 13,
+        "created_at": "2026-02-07 10:42:07",
+        "updated_at": "2026-02-07 10:42:07"
+    },
+    "timestamp": "2026-02-07 10:42:07",
+    "message": "Squadra creata con successo"
+}
+
+{
+    "success": true,
+    "data": {
+        "team_name": "Real Madrid",
+        "deleted_at": null,
+        "id": 14,
+        "created_at": "2026-02-07 10:42:23",
+        "updated_at": "2026-02-07 10:42:23"
+    },
+    "timestamp": "2026-02-07 10:42:23",
+    "message": "Squadra creata con successo"
+}
+
+{
+    "success": true,
+    "data": {
+        "team_name": "Barcellona",
+        "deleted_at": null,
+        "id": 15,
+        "created_at": "2026-02-07 10:42:43",
+        "updated_at": "2026-02-07 10:42:43"
+    },
+    "timestamp": "2026-02-07 10:42:43",
+    "message": "Squadra creata con successo"
+}
+
+{
+    "success": true,
+    "data": {
+        "team_name": "Manchester United",
+        "deleted_at": null,
+        "id": 16,
+        "created_at": "2026-02-07 10:43:01",
+        "updated_at": "2026-02-07 10:43:01"
+    },
+    "timestamp": "2026-02-07 10:43:01",
+    "message": "Squadra creata con successo"
+}
+
+{
+    "success": true,
+    "data": {
+        "team_name": "Chelsea",
+        "deleted_at": null,
+        "id": 17,
+        "created_at": "2026-02-07 10:43:30",
+        "updated_at": "2026-02-07 10:43:30"
+    },
+    "timestamp": "2026-02-07 10:43:30",
+    "message": "Squadra creata con successo"
+}
+
+{
+    "success": true,
+    "data": {
+        "team_name": "Paris Saint Germain",
+        "deleted_at": null,
+        "id": 18,
+        "created_at": "2026-02-07 10:43:49",
+        "updated_at": "2026-02-07 10:43:49"
+    },
+    "timestamp": "2026-02-07 10:43:49",
+    "message": "Squadra creata con successo"
+}
+
+POST TOURNAMENT:
+
+{
+    "success": true,
+    "data": {
+        "name_tournament": "Torneo TEST",
+        "date_tournament": "2026-02-10",
+        "place": "Berlino",
+        "tournament_winner_team_id": null,
+        "tournament_state": "setup",
+        "id": 3,
+        "created_at": "2026-02-07 10:47:35",
+        "updated_at": "2026-02-07 10:47:35"
+    },
+    "timestamp": "2026-02-07 10:47:35",
+    "message": "Torneo creato con successo"
+}
+
+POST TOURNAMENT/TEAMS:
+
+{
+    "success": true,
+    "data": {
+        "team_id": 11,
+        "tournament_id": 3,
+        "team_state": "in_game",
+        "id": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    "timestamp": "2026-02-07 10:49:17",
+    "message": "Squadra iscritta con successo"
+}
+{
+    "success": true,
+    "data": {
+        "team_id": 12,
+        "tournament_id": 3,
+        "team_state": "in_game",
+        "id": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    "timestamp": "2026-02-07 10:49:59",
+    "message": "Squadra iscritta con successo"
+}
+
+{
+    "success": true,
+    "data": {
+        "team_id": 13,
+        "tournament_id": 3,
+        "team_state": "in_game",
+        "id": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    "timestamp": "2026-02-07 10:50:12",
+    "message": "Squadra iscritta con successo"
+}
+
+{
+    "success": true,
+    "data": {
+        "team_id": 14,
+        "tournament_id": 3,
+        "team_state": "in_game",
+        "id": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    "timestamp": "2026-02-07 10:50:30",
+    "message": "Squadra iscritta con successo"
+}
+
+{
+    "success": true,
+    "data": {
+        "team_id": 15,
+        "tournament_id": 3,
+        "team_state": "in_game",
+        "id": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    "timestamp": "2026-02-07 10:50:48",
+    "message": "Squadra iscritta con successo"
+}
+
+{
+    "success": true,
+    "data": {
+        "team_id": 16,
+        "tournament_id": 3,
+        "team_state": "in_game",
+        "id": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    "timestamp": "2026-02-07 10:50:59",
+    "message": "Squadra iscritta con successo"
+}
+
+{
+    "success": true,
+    "data": {
+        "team_id": 17,
+        "tournament_id": 3,
+        "team_state": "in_game",
+        "id": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    "timestamp": "2026-02-07 10:51:17",
+    "message": "Squadra iscritta con successo"
+}
+
+{
+    "success": true,
+    "data": {
+        "team_id": 18,
+        "tournament_id": 3,
+        "team_state": "in_game",
+        "id": null,
+        "created_at": null,
+        "updated_at": null
+    },
+    "timestamp": "2026-02-07 10:51:31",
+    "message": "Squadra iscritta con successo"
+}
+
+CHECK delle squadre al torneo (http://localhost:8000/api/tournaments/3/teams)
+
+{
+    "success": true,
+    "data": [
+        {
+            "team_id": 11,
+            "tournament_id": 3,
+            "team_state": "in_game",
+            "id": null,
+            "created_at": "2026-02-07 10:49:17.623762",
+            "updated_at": null
+        },
+        {
+            "team_id": 12,
+            "tournament_id": 3,
+            "team_state": "in_game",
+            "id": null,
+            "created_at": "2026-02-07 10:49:59.027725",
+            "updated_at": null
+        },
+        {
+            "team_id": 13,
+            "tournament_id": 3,
+            "team_state": "in_game",
+            "id": null,
+            "created_at": "2026-02-07 10:50:12.975513",
+            "updated_at": null
+        },
+        {
+            "team_id": 14,
+            "tournament_id": 3,
+            "team_state": "in_game",
+            "id": null,
+            "created_at": "2026-02-07 10:50:30.706782",
+            "updated_at": null
+        },
+        {
+            "team_id": 15,
+            "tournament_id": 3,
+            "team_state": "in_game",
+            "id": null,
+            "created_at": "2026-02-07 10:50:48.302928",
+            "updated_at": null
+        },
+        {
+            "team_id": 16,
+            "tournament_id": 3,
+            "team_state": "in_game",
+            "id": null,
+            "created_at": "2026-02-07 10:50:59.309091",
+            "updated_at": null
+        },
+        {
+            "team_id": 17,
+            "tournament_id": 3,
+            "team_state": "in_game",
+            "id": null,
+            "created_at": "2026-02-07 10:51:17.217978",
+            "updated_at": null
+        },
+        {
+            "team_id": 18,
+            "tournament_id": 3,
+            "team_state": "in_game",
+            "id": null,
+            "created_at": "2026-02-07 10:51:31.967467",
+            "updated_at": null
+        }
+    ],
+    "timestamp": "2026-02-07 10:52:51"
+}
+
+POST per avviare il torneo http://localhost:8000/api/tournaments/3/start -> FUNZIONA
+
+{
+    "success": true,
+    "data": {
+        "name_tournament": "Torneo TEST",
+        "date_tournament": "2026-02-10 00:00:00",
+        "place": "Berlino",
+        "tournament_winner_team_id": null,
+        "tournament_state": "in_progress",
+        "id": 3,
+        "created_at": "2026-02-07 10:47:35",
+        "updated_at": "2026-02-07 10:54:32"
+    },
+    "timestamp": "2026-02-07 10:54:32",
+    "message": "Torneo avviato"
+}
+
+
+CREO LA FINALE: http://localhost:8000/api/games
+
+{
+  "round": "final",
+  "game_state": "scheduled",
+  "id_tournament": 3
+}
+
+
+RESPONSE
+{
+    "success": true,
+    "data": {
+        "round": "final",
+        "game_state": "scheduled",
+        "next_game_id": null,
+        "next_slot": null,
+        "team_a_id": null,
+        "team_b_id": null,
+        "game_winner_team_id": null,
+        "id_tournament": 3,
+        "id": 2,
+        "created_at": "2026-02-07 11:48:55",
+        "updated_at": "2026-02-07 11:48:55"
+    },
+    "timestamp": "2026-02-07 11:48:55",
+    "message": "Partita creata con successo"
+}
+
+CREO LE SEMINFINALI: endpoint =
+
+SEMIFINALE A: 
+
+{
+  "round": "semifinal",
+  "game_state": "scheduled",
+  "id_tournament": 3,
+  "next_game_id": 2,
+  "next_slot": "A"
+}
+
+RESPONSE:
+
+{
+    "success": true,
+    "data": {
+        "round": "semifinal",
+        "game_state": "scheduled",
+        "next_game_id": 2,
+        "next_slot": "A",
+        "team_a_id": null,
+        "team_b_id": null,
+        "game_winner_team_id": null,
+        "id_tournament": 3,
+        "id": 3,
+        "created_at": "2026-02-07 11:52:02",
+        "updated_at": "2026-02-07 11:52:02"
+    },
+    "timestamp": "2026-02-07 11:52:02",
+    "message": "Partita creata con successo"
+}
+
+SEMIFINALE B:
+
+{
+  "round": "semifinal",
+  "game_state": "scheduled",
+  "id_tournament": 3,
+  "next_game_id": 2,
+  "next_slot": "B"
+}
+
+RESPONSE:
+
+{
+    "success": true,
+    "data": {
+        "round": "semifinal",
+        "game_state": "scheduled",
+        "next_game_id": 2,
+        "next_slot": "B",
+        "team_a_id": null,
+        "team_b_id": null,
+        "game_winner_team_id": null,
+        "id_tournament": 3,
+        "id": 4,
+        "created_at": "2026-02-07 11:53:10",
+        "updated_at": "2026-02-07 11:53:10"
+    },
+    "timestamp": "2026-02-07 11:53:10",
+    "message": "Partita creata con successo"
+}
+
+CREO I QUARTI DI FINALE
+
+QUARTO 1
+
+{
+  "round": "quarterfinal",
+  "game_state": "scheduled",
+  "team_a_id": 11,
+  "team_b_id": 12,
+  "id_tournament": 3,
+  "next_game_id": 3,
+  "next_slot": "A"
+}
+
+RESPONSE
+
+{
+    "success": true,
+    "data": {
+        "round": "quarterfinal",
+        "game_state": "scheduled",
+        "next_game_id": 3,
+        "next_slot": "A",
+        "team_a_id": 11,
+        "team_b_id": 12,
+        "game_winner_team_id": null,
+        "id_tournament": 3,
+        "id": 5,
+        "created_at": "2026-02-07 11:54:59",
+        "updated_at": "2026-02-07 11:54:59"
+    },
+    "timestamp": "2026-02-07 11:54:59",
+    "message": "Partita creata con successo"
+}
+
+QUARTO 2
+
+{
+  "round": "quarterfinal",
+  "game_state": "scheduled",
+  "team_a_id": 13,
+  "team_b_id": 14,
+  "id_tournament": 3,
+  "next_game_id": 3,
+  "next_slot": "B"
+}
+
+RESPONSE
+
+{
+    "success": true,
+    "data": {
+        "round": "quarterfinal",
+        "game_state": "scheduled",
+        "next_game_id": 3,
+        "next_slot": "B",
+        "team_a_id": 13,
+        "team_b_id": 14,
+        "game_winner_team_id": null,
+        "id_tournament": 3,
+        "id": 6,
+        "created_at": "2026-02-07 11:55:46",
+        "updated_at": "2026-02-07 11:55:46"
+    },
+    "timestamp": "2026-02-07 11:55:46",
+    "message": "Partita creata con successo"
+}
+
+QUARTO 3
+
+{
+  "round": "quarterfinal",
+  "game_state": "scheduled",
+  "team_a_id": 15,
+  "team_b_id": 16,
+  "id_tournament": 3,
+  "next_game_id": 4,
+  "next_slot": "A"
+}
+
+RESPONSE
+
+{
+    "success": true,
+    "data": {
+        "round": "quarterfinal",
+        "game_state": "scheduled",
+        "next_game_id": 4,
+        "next_slot": "A",
+        "team_a_id": 15,
+        "team_b_id": 16,
+        "game_winner_team_id": null,
+        "id_tournament": 3,
+        "id": 7,
+        "created_at": "2026-02-07 11:56:30",
+        "updated_at": "2026-02-07 11:56:30"
+    },
+    "timestamp": "2026-02-07 11:56:30",
+    "message": "Partita creata con successo"
+}
+
+QUARTO 4
+
+{
+  "round": "quarterfinal",
+  "game_state": "scheduled",
+  "team_a_id": 17,
+  "team_b_id": 18,
+  "id_tournament": 3,
+  "next_game_id": 4,
+  "next_slot": "B"
+}
+
+RESPONSE
+
+{
+    "success": true,
+    "data": {
+        "round": "quarterfinal",
+        "game_state": "scheduled",
+        "next_game_id": 4,
+        "next_slot": "B",
+        "team_a_id": 17,
+        "team_b_id": 18,
+        "game_winner_team_id": null,
+        "id_tournament": 3,
+        "id": 8,
+        "created_at": "2026-02-07 11:57:18",
+        "updated_at": "2026-02-07 11:57:18"
+    },
+    "timestamp": "2026-02-07 11:57:18",
+    "message": "Partita creata con successo"
+}
+
+GIOCO LE PARTITE
+
+id partite:
+
+Quarto 1: 5 - squadre 11-12
+Quarto 2: 6 - squadre 13-14
+Quarto 3: 7 - squadre 15-16
+Quarto 4: 8 - squadre 17-18
+
+Semi A: 3
+Semi B: 4
+
+Finale: 2 
+
+QUARTI 1: http://localhost:8000/api/games/5/play
+
+POST: 
+{
+  "winner_team_id": 11
+}
+
+RESPONSE:
+{
+    "success": true,
+    "data": {
+        "round": "quarterfinal",
+        "game_state": "played",
+        "next_game_id": 3,
+        "next_slot": "A",
+        "team_a_id": 11,
+        "team_b_id": 12,
+        "game_winner_team_id": 11,
+        "id_tournament": 3,
+        "id": 5,
+        "created_at": "2026-02-07 11:54:59",
+        "updated_at": "2026-02-07 12:07:42"
+    },
+    "timestamp": "2026-02-07 12:07:42",
+    "message": "Partita giocata con successo"
+}
+
+QUARTI 2: http://localhost:8000/api/games/6/play
+
+POST:
+{
+  "winner_team_id": 14
+}
+
+RESPONSE:
+{
+    "success": true,
+    "data": {
+        "round": "quarterfinal",
+        "game_state": "played",
+        "next_game_id": 3,
+        "next_slot": "B",
+        "team_a_id": 13,
+        "team_b_id": 14,
+        "game_winner_team_id": 14,
+        "id_tournament": 3,
+        "id": 6,
+        "created_at": "2026-02-07 11:55:46",
+        "updated_at": "2026-02-07 12:11:47"
+    },
+    "timestamp": "2026-02-07 12:11:47",
+    "message": "Partita giocata con successo"
+}
+
+QUARTI 3: http://localhost:8000/api/games/7/play
+
+POST:
+{
+  "winner_team_id": 16
+}
+
+RESPONSE:
+{
+    "success": true,
+    "data": {
+        "round": "quarterfinal",
+        "game_state": "played",
+        "next_game_id": 4,
+        "next_slot": "A",
+        "team_a_id": 15,
+        "team_b_id": 16,
+        "game_winner_team_id": 16,
+        "id_tournament": 3,
+        "id": 7,
+        "created_at": "2026-02-07 11:56:30",
+        "updated_at": "2026-02-07 12:13:27"
+    },
+    "timestamp": "2026-02-07 12:13:27",
+    "message": "Partita giocata con successo"
+}
+
+QUARTI 4: http://localhost:8000/api/games/8/play
+
+POST:
+{
+  "winner_team_id": 17
+}
+
+RESPONSE:
+{
+    "success": true,
+    "data": {
+        "round": "quarterfinal",
+        "game_state": "played",
+        "next_game_id": 4,
+        "next_slot": "B",
+        "team_a_id": 17,
+        "team_b_id": 18,
+        "game_winner_team_id": 17,
+        "id_tournament": 3,
+        "id": 8,
+        "created_at": "2026-02-07 11:57:18",
+        "updated_at": "2026-02-07 12:14:45"
+    },
+    "timestamp": "2026-02-07 12:14:45",
+    "message": "Partita giocata con successo"
+}
+
+SEMIFINALE A: http://localhost:8000/api/games/3/play
+
+POST:
+{
+  "winner_team_id": 11
+}
+
+RESPONSE:
+{
+    "success": true,
+    "data": {
+        "round": "semifinal",
+        "game_state": "played",
+        "next_game_id": 2,
+        "next_slot": "A",
+        "team_a_id": 11,
+        "team_b_id": 14,
+        "game_winner_team_id": 11,
+        "id_tournament": 3,
+        "id": 3,
+        "created_at": "2026-02-07 11:52:02",
+        "updated_at": "2026-02-07 12:15:57"
+    },
+    "timestamp": "2026-02-07 12:15:57",
+    "message": "Partita giocata con successo"
+}
+
+SEMIFINALE B: http://localhost:8000/api/games/4/play
+
+POST:
+{
+  "winner_team_id": 16
+}
+
+RESPONSE:
+{
+    "success": true,
+    "data": {
+        "round": "semifinal",
+        "game_state": "played",
+        "next_game_id": 2,
+        "next_slot": "B",
+        "team_a_id": 16,
+        "team_b_id": 17,
+        "game_winner_team_id": 16,
+        "id_tournament": 3,
+        "id": 4,
+        "created_at": "2026-02-07 11:53:10",
+        "updated_at": "2026-02-07 12:17:48"
+    },
+    "timestamp": "2026-02-07 12:17:48",
+    "message": "Partita giocata con successo"
+}
+
+FINALE: http://localhost:8000/api/games/2/play
+
+POST:
+{
+  "winner_team_id": 11
+}
+
+RESPONSE:
+{
+    "success": true,
+    "data": {
+        "round": "final",
+        "game_state": "played",
+        "next_game_id": null,
+        "next_slot": null,
+        "team_a_id": 11,
+        "team_b_id": 16,
+        "game_winner_team_id": 11,
+        "id_tournament": 3,
+        "id": 2,
+        "created_at": "2026-02-07 11:48:55",
+        "updated_at": "2026-02-07 12:18:48"
+    },
+    "timestamp": "2026-02-07 12:18:48",
+    "message": "Partita giocata con successo"
+}
+
+CHECK FINALE:
+
+GET http://localhost:8000/api/tournaments/3
+
+RESPONSE:
+{
+    "success": true,
+    "data": {
+        "name_tournament": "Torneo TEST",
+        "date_tournament": "2026-02-10 00:00:00",
+        "place": "Berlino",
+        "tournament_winner_team_id": 11,
+        "tournament_state": "concluded",
+        "id": 3,
+        "created_at": "2026-02-07 10:47:35",
+        "updated_at": "2026-02-07 12:18:48"
+    },
+    "timestamp": "2026-02-07 12:21:21"
+}
+
+TEST FINALI PER ERRORI:
+
+TEST 1:
+POST: http://localhost:8000/api/games/5/play
+
+RESPONSE:
+{
+    "success": false,
+    "message": "La partita non può essere giocata", (meglio il messaggio "la partita è stata già giocata)?
+    "timestamp": "2026-02-07 12:29:34"
+}
+
+TEST 2:
+Stesso endpoint del test 1
+
+POST:
+{
+  "winner_team_id": 999
+}
+
+RESPONSE:
+{
+    "success": false,
+    "message": "Squadra vincitrice non valida",
+    "timestamp": "2026-02-07 12:32:01"
+}
+
